@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pusat informasi, literasi, dan pengetahuan Perpustakaan UIN Syarif Hidayatullah Jakarta.">
+  <title>Perpustakaan UIN Syarif Hidayatullah Jakarta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="beranda">
+    <h1>Perpustakaan UIN Syarif Hidayatullah Jakarta</h1>
+    <p>Pusat Informasi, Literasi, dan Pengetahuan</p>
+    <a class="tombol" href="#layanan">Lihat Layanan</a>
+  </header>
+
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#katalog">Katalog</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#jam-layanan">Jam Layanan</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <main>
+
+    <section id="tentang">
+      <h2>Tentang Kami</h2>
+      <div class="tentang">
+        <div>
+          <p>Perpustakaan UIN Syarif Hidayatullah Jakarta merupakan pusat informasi dan sumber belajar yang mendukung kegiatan akademik mahasiswa, dosen, dan sivitas akademika.</p>
+          <p>Perpustakaan menyediakan berbagai koleksi bacaan dan sumber informasi untuk mendukung kegiatan belajar, penelitian, serta meningkatkan budaya literasi melalui layanan yang terintegrasi antara ruang fisik dan digital.</p>
+        </div>
+        <img src="gambar1.jpg" alt="Gedung Perpustakaan UIN Syarif Hidayatullah Jakarta" ="Gedung Perpustakaan">
+      </div>
+    </section>
+
+    <section id="galeri">
+      <h2>Galeri Perpustakaan</h2>
+      <p>Suasana dan fasilitas Perpustakaan UIN Syarif Hidayatullah Jakarta. Klik foto untuk memperbesar.</p>
+
+      <div class="galeri">
+        <figure>
+          <img src="gambar1.jpg" alt="Gedung Perpustakaan UIN Syarif Hidayatullah Jakarta" ="Gedung Perpustakaan">
+          <figcaption>Gedung Perpustakaan</figcaption>
+        </figure>
+        <figure>
+          <img src="gambar2.jpg" alt="Ruang baca dengan meja dan kursi" ="Ruang Baca">
+          <figcaption>Ruang Baca</figcaption>
+        </figure>
+        <figure>
+          <img src="gambar3.jpg" alt="Rak koleksi buku perpustakaan" ="Rak Koleksi">
+          <figcaption>Rak Koleksi</figcaption>
+        </figure>
+        <figure>
+          <img src="gambar4.jpg" alt="Meja layanan sirkulasi" ="Meja Layanan">
+          <figcaption>Meja Layanan</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="katalog">
+      <h2>Katalog Perpustakaan</h2>
+      <div class="kotak-katalog">
+        <p>Temukan koleksi buku dan sumber informasi yang kamu butuhkan melalui Katalog Online (OPAC) resmi perpustakaan.</p>
+        <ol>
+          <li>Telusuri koleksi di katalog online.</li>
+          <li>Cek ketersediaan koleksi.</li>
+          <li>Catat <strong>Call Number</strong>-nya.</li>
+          <li>Datang langsung ke perpustakaan.</li>
+        </ol>
+        <a class="tombol hijau" href="https://tulis.uinjkt.ac.id/" target="_blank" rel="noopener noreferrer">Buka Katalog Online</a>
+      </div>
+    </section>
+
+    <section id="layanan">
+      <h2>Layanan Perpustakaan</h2>
+      <p>Layanan terpadu yang menghubungkan ruang fisik dan digital untuk mendukung pembelajaran dan penelitian sivitas akademika.</p>
+
+      <div class="kartu-layanan">
+        <div class="kartu">
+          <span class="ikon">📚</span>
+          <span class="no">01</span>
+          <h3>Layanan Sirkulasi</h3>
+          <p>Aktivasi anggota, peminjaman koleksi fisik, Bebas Pustaka Online, dan peminjaman tempat diskusi.</p>
+          <button type="button" class="tombol hijau kecil" data-buka="modalSirkulasi">Buka Layanan</button>
+        </div>
+        <div class="kartu">
+          <span class="ikon">🔎</span>
+          <span class="no">02</span>
+          <h3>Katalog Online</h3>
+          <p>Telusuri koleksi fisik dan digital: buku teks, referensi akademik, hingga literatur terbaru.</p>
+          <button type="button" class="tombol hijau kecil" data-buka="modalKatalog">Buka Layanan</button>
+        </div>
+        <div class="kartu">
+          <span class="ikon">📰</span>
+          <span class="no">03</span>
+          <h3>Akses E-Jurnal</h3>
+          <p>Jurnal ilmiah elektronik, e-resources, database langganan, dan repositori karya ilmiah.</p>
+          <button type="button" class="tombol hijau kecil" data-buka="modalEJurnal">Buka Layanan</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="jam-layanan">
+      <h2>Jam Layanan Fisik</h2>
+      <div class="tabel-bungkus">
+        <table>
+          <thead>
+            <tr><th>Hari</th><th>Waktu</th><th>Istirahat</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Senin – Kamis</td><td>08.00 – 20.00 WIB</td><td>12.00 – 13.00 WIB</td></tr>
+            <tr><td>Jumat</td><td>08.00 – 16.00 WIB</td><td>11.30 – 13.00 WIB</td></tr>
+            <tr><td>Sabtu – Minggu / Libur Nasional</td><td class="tutup-hari">Tutup</td><td>-</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="catatan">Berdasarkan Surat Edaran (SE) Rektor UIN Syarif Hidayatullah Jakarta Nomor 10 Tahun 2026. Jam layanan dapat berubah, cek situs resmi untuk info terbaru.</p>
+    </section>
+
+    <section id="kontak">
+      <h2>Kontak Kami</h2>
+      <p>Untuk informasi lebih lanjut, silakan hubungi perpustakaan atau kunjungi situs resminya.</p>
+      <div class="grid-kontak">
+        <div class="info"><strong>📍 Alamat</strong>Jl. Ir. H. Djuanda No. 95 Ciputat, Kota Tangerang Selatan 15412</div>
+        <div class="info"><strong>✉️ Email</strong><a href="mailto:perpustakaan@apps.uinjkt.ac.id">perpustakaan@apps.uinjkt.ac.id</a></div>
+        <div class="info"><strong>💬 WhatsApp (Go Library)</strong><a href="https://wa.me/6282321221957" target="_blank" rel="noopener noreferrer">082321221957</a></div>
+      </div>
+      <p style="margin-top:20px;"><a class="tombol hijau" href="https://perpus.uinjkt.ac.id/" target="_blank" rel="noopener noreferrer">Situs Resmi Perpustakaan</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Nama: Fitri Ramadhani</p>
+    <p>NIM: 2311050066</p>
+    <p>Tahun: 2026</p>
+  </footer>
+
+  <!-- MODAL: LAYANAN SIRKULASI -->
+  <div class="modal" id="modalSirkulasi" role="dialog" aria-modal="true" aria-labelledby="jSirkulasi" hidden>
+    <div class="modal-isi">
+      <button type="button" class="modal-tutup" data-tutup aria-label="Tutup">&times;</button>
+      <h2 id="jSirkulasi">📚 Layanan Sirkulasi</h2>
+      <p>Layanan peminjaman koleksi fisik dan layanan pendukungnya bagi sivitas akademika.</p>
+
+      <h3>Aktivasi Anggota Perpustakaan</h3>
+      <p>Aktivasi dilakukan secara online. Setelah terdaftar sebagai anggota, kamu mendapat akses penuh ke peminjaman koleksi fisik dan fasilitas lainnya.</p>
+      <p class="catatan">Aktivasi hanya untuk sivitas akademika. Pengunjung umum hanya dapat membaca koleksi fisik di perpustakaan.</p>
+
+      <h3>Alur Peminjaman</h3>
+      <ol>
+        <li>Telusuri koleksi di katalog online dan catat Call Number.</li>
+        <li>Ambil koleksi di perpustakaan.</li>
+        <li>Proses peminjaman di meja layanan.</li>
+      </ol>
+
+      <h3>Layanan Lainnya</h3>
+      <ul>
+        <li><strong>Bebas Pustaka Online</strong>, syarat wajib pendaftaran Yudisium dan Wisuda. Pastikan status AIS aktif, nilai sudah tervalidasi, dan tidak ada tunggakan pengembalian koleksi.</li>
+        <li><strong>Peminjaman Tempat</strong> untuk diskusi tertutup, cukup isi form online.</li>
+      </ul>
+
+      <div class="aksi-modal">
+        <a class="tombol hijau kecil" href="https://tulis.uinjkt.ac.id/aktivasi.jsp" target="_blank" rel="noopener noreferrer">Aktivasi Anggota</a>
+        <a class="tombol garis kecil" href="https://s.id/LayananValidasiBebasPustaka" target="_blank" rel="noopener noreferrer">Bebas Pustaka</a>
+        <a class="tombol garis kecil" href="http://tulis.uinjkt.ac.id/pinjamruang.jsp" target="_blank" rel="noopener noreferrer">Pinjam Tempat</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: KATALOG ONLINE -->
+  <div class="modal" id="modalKatalog" role="dialog" aria-modal="true" aria-labelledby="jKatalog" hidden>
+    <div class="modal-isi">
+      <button type="button" class="modal-tutup" data-tutup aria-label="Tutup">&times;</button>
+      <h2 id="jKatalog">🔎 Katalog Online</h2>
+      <p>Temukan beragam koleksi untuk menunjang pembelajaran dan penelitian, mulai dari buku teks, referensi akademik, hingga literatur terbaru.</p>
+
+      <h3>Koleksi Fisik (OPAC)</h3>
+      <p>Telusuri katalog, cek ketersediaan, catat Call Number, lalu datang langsung ke perpustakaan.</p>
+
+      <h3>Koleksi Digital</h3>
+      <p><strong>Touch &amp; Go Mobile Library</strong> memungkinkan kamu membaca buku dari handphone kapan saja. Tersedia versi Google Play Store dan Windows (login memakai email).</p>
+      <p><strong>IG Publishing</strong> menyediakan e-book internasional. Bisa diakses lewat WiFi UIN Jakarta, atau dari luar jaringan dengan mengisi form permintaan akses.</p>
+
+      <h3>Tidak menemukan literatur?</h3>
+      <p>Gunakan layanan Permintaan Literatur, dan tim pustakawan akan membantu menindaklanjuti.</p>
+
+      <div class="aksi-modal">
+        <a class="tombol hijau kecil" href="https://tulis.uinjkt.ac.id/" target="_blank" rel="noopener noreferrer">Buka Katalog (OPAC)</a>
+        <a class="tombol garis kecil" href="https://web-golibrary.uinjkt.ac.id/" target="_blank" rel="noopener noreferrer">Go Library Web</a>
+        <a class="tombol garis kecil" href="https://play.google.com/store/apps/details?id=mam.reader.uinjkt&hl=en_US" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a class="tombol garis kecil" href="https://s.id/aksespermintaanliteratur" target="_blank" rel="noopener noreferrer">Permintaan Literatur</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: AKSES E-JURNAL -->
+  <div class="modal" id="modalEJurnal" role="dialog" aria-modal="true" aria-labelledby="jEJurnal" hidden>
+    <div class="modal-isi">
+      <button type="button" class="modal-tutup" data-tutup aria-label="Tutup">&times;</button>
+      <h2 id="jEJurnal">📰 Akses E-Jurnal</h2>
+      <p>Akses publikasi ilmiah dan database yang dilanggan untuk memperkaya wawasan dan mendukung karya akademik berkualitas.</p>
+
+      <h3>Platform Utama</h3>
+      <ul>
+        <li><strong>e-Journal UIN Jakarta</strong>, platform publikasi karya ilmiah sivitas akademika.</li>
+        <li><strong>e-Resources (MapMyAccess)</strong>, kemudahan akses berbagai koleksi e-resources yang dilanggan.</li>
+        <li><strong>Repositori UIN Jakarta</strong>, karya ilmiah sivitas akademika.</li>
+      </ul>
+
+      <h3>Database yang Dilanggan (Area Kampus)</h3>
+      <div class="chip-bungkus">
+        <a class="chip" href="https://academic.oup.com/journals" target="_blank" rel="noopener noreferrer">Oxford Academic</a>
+        <a class="chip" href="https://www.emerald.com/insight/" target="_blank" rel="noopener noreferrer">Emerald Insight</a>
+        <a class="chip" href="https://www.proquest.com/" target="_blank" rel="noopener noreferrer">ProQuest</a>
+        <a class="chip" href="https://www.cambridge.org/core/" target="_blank" rel="noopener noreferrer">Cambridge Core</a>
+        <a class="chip" href="https://www.jstor.org/" target="_blank" rel="noopener noreferrer">JSTOR</a>
+        <a class="chip" href="https://onlinelibrary.wiley.com/" target="_blank" rel="noopener noreferrer">Wiley</a>
+        <a class="chip" href="https://www.almanhal.com/" target="_blank" rel="noopener noreferrer">Almanhal</a>
+      </div>
+      <p class="catatan">Database langganan dapat diakses dari area kampus. Untuk akses lain, lihat panduan MapMyAccess di situs perpustakaan.</p>
+
+      <div class="aksi-modal">
+        <a class="tombol hijau kecil" href="https://journal.uinjkt.ac.id/" target="_blank" rel="noopener noreferrer">e-Journal UIN Jakarta</a>
+        <a class="tombol garis kecil" href="https://uinjkt.mapmyaccess.com/" target="_blank" rel="noopener noreferrer">e-Resources</a>
+        <a class="tombol garis kecil" href="http://repository.uinjkt.ac.id/dspace/" target="_blank" rel="noopener noreferrer">Repositori</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX GALERI -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox-tutup" id="lightboxTutup" aria-label="Tutup">&times;</button>
+    <figure>
+      <img id="lightboxGambar" src="" alt="">
+      <figcaption id="lightboxKet"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
